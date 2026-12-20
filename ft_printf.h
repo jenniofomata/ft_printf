@@ -24,7 +24,7 @@ typedef struct s_printf
 	va_list	ap;
 	int		count;
 	char	conv;
-} t_printf;	
+}	t_printf;
 
 int		ft_printf(const char *format, ...);
 void	ft_putchar_pf(t_printf *pf, char c);
