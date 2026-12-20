@@ -120,8 +120,9 @@ These match glibc on Linux, the libc the output is compared against:
 ## Resources
 
 - `man 3 printf`, `man 3 stdarg`
-- ISO C11 standard, section 7.16 (`<stdarg.h>`)
-- [cppreference: Variadic functions](https://en.cppreference.com/w/c/variadic)
+- [cppreference: Variadic functions](https://cppreference.com/c/variadic)
+- [Variadic Functions in C](https://www.geeksforgeeks.org/c/variadic-functions-in-c/)
+- 
 
 ### Use of AI
-
+AI was used in this project as a reviewer: reviewed my code and ran testers + helped draft this README.
