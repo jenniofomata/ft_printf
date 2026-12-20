@@ -36,9 +36,9 @@ static void	ft_convert(t_printf *pf)
 		ft_putnbr_base_pf(pf, va_arg(pf->ap, unsigned int), HEX_LOW);
 	else if (pf->conv == 'X')
 		ft_putnbr_base_pf(pf, va_arg(pf->ap, unsigned int), HEX_UP);
-	else if (pf->conv == '%');
+	else if (pf->conv == '%')
 		ft_putchar_pf(pf, '%');
-	else if (pf->conv =='\0')
+	else if (pf->conv == '\0')
 		pf->count = -1;
 	else
 	{
@@ -54,7 +54,7 @@ int	ft_printf(const char *format, ...)
 	if (!format)
 		return (-1);
 	pf.count = 0;
-	va.start(pf.ap, format);
+	va_start(pf.ap, format);
 	while (*format)
 	{
 		if (*format == '%')

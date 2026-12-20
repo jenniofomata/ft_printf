@@ -26,10 +26,10 @@ void	ft_putchar_pf(t_printf *pf, char c)
 void	ft_putstr_pf(t_printf *pf, const char *s)
 {
 	if (!s)
-		s = "(null)"
+		s = "(null)";
 	while (*s)
 	{
-		ft_putchar_pf(pf, *s)
+		ft_putchar_pf(pf, *s);
 		s++;
 	}
-}	
+}
